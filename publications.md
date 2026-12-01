@@ -13,7 +13,6 @@ See my full Publication at <a href="https://scholar.google.com/citations?user=fj
 <ul>
 	<li><p>Xin-Xiang Li, Yu-Xuan Bai, Yuan Liu, Yi-Lin Wang, Zhi-Xuan Piao, Lu-Han Yang, <b>Xiaoyong Pan</b>, Wen-Hui Lin, Hong-Bin Shen.Widespread presence of functional NLSs across archaeal proteomes suggests the pre-existence of an importin-NLS recognition network. PNAS 2026 (In press ) </p>
 </li>
-<ul>
 	<li><p>Yiming Xue, Xiaojian Liu, Weimin Zhu, Shengfan Wang, Hong-Bin Shen,<b>Xiaoyong Pan^</b>. ProRB: A Structure-free Unified Framework for Joint Prediction and Design of Protein-RNA Interactions. Nucleic Acids Research 2026 (In press ) </p>
 </li>
 <li><p>
